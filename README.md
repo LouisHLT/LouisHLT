@@ -3,8 +3,8 @@ My name is Louis and in 2027 i'll finish my master in software engineering at EP
 <br>
 During 2025-2026 i was at Unimore *(**Uni**versita Di **Mo**dena e **R**eggio **E**milia)* in Modena, Italia, doing a master's degree in Artificial Intelligence.
 
-- 🤖 : Robotis Reasearch Intern at <a href="[https://www.isir.upmc.fr/]"> ISIR (*Instituts des Systèmes Intelligent et de Robotique*)</a> . Working on motion capture, continuous trunk robots, ai model training and process development.
-- 💼 : Former intern at <a href="https://www.celest.science/"> Celest.Science</a> as a cloud engineer), <a href="https://csl.sony.fr/"> Sony CSL Paris</a> as a Programming Researcher and <a href="https://www.vinci.com/"> Vinci </a>  as a Systems and Network Engineer.
+- 🤖 : Robotis Reasearch Intern at <a href="https://www.isir.upmc.fr/"> ISIR</a>. Working on motion capture, continuous trunk robots, ai model training and process development.
+- 💼 : Former intern at <a href="https://www.celest.science/"> Celest.Science</a> as a cloud engineer, <a href="https://csl.sony.fr/"> Sony CSL Paris</a> as a Programming Researcher and <a href="https://www.vinci.com/"> Vinci </a>  as a Systems and Network Engineer.
 - ⌛ : Looking for opportunities in reaserch (informatic for part of it at least) : robotics, ai, others.
 On a completely different note, I'm also open to motorsport engineering as a data analyst or software engineer; though I have no experience in motorsport yet.
 - I am passionate about photography, opera, and about motorsports.
