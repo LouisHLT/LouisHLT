@@ -1,86 +1,129 @@
-<div id="header" align="center">
-      <img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="200"/>
-</div>
-
-<h1>
-  <p align="center"/>
-  Hello there !
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"/>
-  </p>
-</h1>
-
-### About Me 👨‍💻 &nbsp;
-My name is Louis and I'm studying computer science at **EPITECH Paris** : 
-
-
-<!-- - 🎚️: Cloud Engineer intern at <a href="https://www.celest.science/"> Celest.Science</a> . Working on AWS Cloud infrastructure, Terraform(IaC) and CI/CD pipelines. -->
-<!-- - ⌛ : Looking for Job Opportunities in MotorSpot Engineering. -->
-- 🖥️ : I am passionate about the world of computer science and about automobiles and motor sports.
-- 💼: Former intern at <a href="https://www.celest.science/"> Celest.Science</a>, <a href="https://csl.sony.fr/"> Sony CSL Paris</a> and <a href="https://www.vinci.com/"> Vinci </a>.
-  
----
-
-### 🔧Tools and Technologies
-#### Languages
-<p>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" title="C" alt="C" width="45" height="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" width="45" heigth="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" width="45" heigth="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg" width="45" heigth="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" width="40" heigth="40" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/haskell/haskell-original.svg" width="45" heigth="45" />
-</p>
-
-<!--- ### OS
-<p>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/windows8/windows8-original.svg" width="45" heigth="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" width="45" heigth="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/fedora/fedora-original.svg" width="45" weigth="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redhat/redhat-plain-wordmark.svg" width="45" weigth="45" />
-</p> -->
-
-#### Tools
-<p>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-plain-wordmark.svg" width="45" heigth="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" width="45" heigth="45" />
-  <img src="https://pngimg.com/uploads/github/github_PNG40.png" width="45" height="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/gimp/gimp-original.svg" width="45" heigth="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/ansible/ansible-original-wordmark.svg" width="45" heigth="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/azure/azure-original-wordmark.svg" width="45" heigth="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/jenkins/jenkins-original.svg" width="45" heigth="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-plain-wordmark.svg" width="45" heigth="45" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/sqlite/sqlite-original-wordmark.svg" width="45" heigth="45" />
-      
-</p>
-
- ## 📈Github stats 
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=LouisHLT&theme=github_dark)
-
- ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LouisHLT&theme=github_dark) 
- 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LouisHLT&layout=compact&theme=github_dark&show_icons=true)](https://github.com/LouisHLT/github-readme-stats)
-
-## 📞Contact Me
-<div>
-  <samp>
-    <p align="center">
-      <br/>
-      <a href="mailto:louis.hulot@outlook.fr" target="blank"><img align="center"
-         src="https://img.shields.io/badge/gmail-EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white"
-         alt="azzar" height="30"/></a>
-    </p>
-      <div id="badge"  align="center">
-        <a href="https://www.linkedin.com/in/louis-hulot/">
-           <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-        </a>
-      </div>
-  <p align="center">
-      <br>
-    </p>
-  </samp>
-</div>
-
-![Profile Views](https://komarev.com/ghpvc/?username=LouisHLT) 
+### Hello 
+My name is Louis and in 2027 i'll finish my master in software engineering at EPITECH Paris. 
 <br>
-Last edit on: 03/04/2025
+During 2025-2026 i was at Unimore *(**Uni**versita Di **Mo**dena e **R**eggio **E**milia)* in Modena, Italia, doing a master's degree in Artificial Intelligence.
+
+- 🤖 : Robotis Reasearch Intern at <a href="[https://www.isir.upmc.fr/]"> ISIR (*Instituts des Systèmes Intelligent et de Robotique*)</a> . Working on motion capture, continuous trunk robots, ai model training and process development.
+- 💼 : Former intern at <a href="https://www.celest.science/"> Celest.Science</a> as a cloud engineer), <a href="https://csl.sony.fr/"> Sony CSL Paris</a> as a Programming Researcher and <a href="https://www.vinci.com/"> Vinci </a>  as a Systems and Network Engineer.
+- ⌛ : Looking for opportunities in reaserch (informatic for part of it at least) : robotics, ai, others.
+On a completely different note, I'm also open to motorsport engineering as a data analyst or software engineer; though I have no experience in motorsport yet.
+- I am passionate about photography, opera, and about motorsports.
+
+
+[LinkedIn](https://www.linkedin.com/in/louis-hulot/) &nbsp;·&nbsp; [hulot.l@outlook.fr](mailto:hulot.l@outlook.fr)
+
+### Experience
+
+<table>
+  <tr>
+    <td width="200"><b>Dec 2026 – present</b></td>
+    <td width="640"><b>Robotics Research Intern</b> · <a href="https://www.isir.upmc.fr/">ISIR</a>, Paris<br>
+      Motion capture, continuum trunk robots, AI model training and process development.</td>
+  </tr>
+  <tr>
+    <td width="200"><b>Mar – Jul 2025</b></td>
+    <td width="640"><b>Cloud Engineer Intern</b> · <a href="https://www.celest.science/">Celest.Science</a>, Paris<br>
+      AWS infrastructure with Terraform, CI/CD, automated climate data pipelines.</td>
+  </tr>
+  <tr>
+    <td width="200"><b>Sep 2024 – Feb 2025</b></td>
+    <td width="640"><b>Programming Researcher Intern</b> · <a href="https://csl.sony.fr/">Sony CSL</a>, Paris<br>
+      Audio processing for neural pitch estimation, APIs for source separation.</td>
+  </tr>
+  <tr>
+    <td width="200"><b>Jul – Dec 2023</b></td>
+    <td width="640"><b>Systems and Network Engineer Intern</b> · <a href="https://www.vinci.com/">Vinci Autoroutes</a>, Paris<br>
+      Migration of an internal PHP tool, network security monitoring.</td>
+  </tr>
+</table>
+
+## Selected projects
+
+<table>
+  <tr>
+    <td width="420" valign="top">
+      <h4><a href="https://github.com/LouisHLT/VLM_Hallucinations">VLM_Hallucinations</a></h4>
+      <p>Do vision-language models really see what they describe? Object and counting benchmarks on LLaVA, Qwen and InternVL, with mitigation tests.</p>
+      <p><code>Python</code> <code>Jupyter</code></p>
+    </td>
+    <td width="420" valign="top">
+      <h4><a href="https://github.com/R-PalaceOnDanse/Cloud-Native-DevOps">Cloud-Native-DevOps</a></h4>
+      <p>Team project: an event-driven pixel canvas on Google Cloud, with GKE and self-hosted CI runners.</p>
+      <p><code>Terraform</code> <code>Helm</code> <code>GCP</code> <code>GitHub Actions</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="420" valign="top">
+      <h4><a href="https://github.com/LouisHLT/f1_telemetry_matlab">f1_telemetry_matlab</a></h4>
+      <p>Formula 1 telemetry plots: speed, throttle, GPS traces and track dominance.</p>
+      <p><code>MATLAB</code></p>
+    </td>
+    <td width="420" valign="top">
+      <h4><a href="https://github.com/LouisHLT/N-body-problem_sim">N-body-problem_sim</a></h4>
+      <p>Gravitational N-body simulation with an interactive 3D viewer.</p>
+      <p><code>MATLAB</code> <code>Python</code></p>
+    </td>
+  </tr>
+</table>
+
+### Tools
+
+<table>
+  <tr>
+    <td width="200"><b>Languages</b></td>
+    <td width="640">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" title="Python" alt="Python" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" title="C" alt="C" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" title="C++" alt="C++" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Bash-Dark.svg" title="Bash" alt="Bash" width="36" height="36" />
+      <!-- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" title="MATLAB" alt="MATLAB" width="36" height="36" /> -->
+    </td>
+  </tr>
+  <tr>
+    <td width="200"><b>AI &amp; Data</b></td>
+    <td width="640">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" title="PyTorch" alt="PyTorch" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" title="OpenCV" alt="OpenCV" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" title="NumPy" alt="NumPy" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" title="Jupyter" alt="Jupyter" width="36" height="36" />
+    </td>
+  </tr>
+  <tr>
+    <td width="200"><b>Cloud &amp; DevOps</b></td>
+    <td width="640">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-plain.svg" title="AWS" alt="AWS" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" title="Google Cloud" alt="Google Cloud" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" title="Terraform" alt="Terraform" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" title="Kubernetes" alt="Kubernetes" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" title="GitHub Actions" alt="GitHub Actions" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" title="GitLab CI" alt="GitLab CI" width="36" height="36" />
+    </td>
+  </tr>
+  <tr>
+    <td width="200"><b>Backend &amp; Databases</b></td>
+    <td width="640">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" title="FastAPI" alt="FastAPI" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Django.svg" title="Django" alt="Django" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" title="MongoDB" alt="MongoDB" width="36" height="36" />
+    </td>
+  </tr>
+  <tr>
+    <td width="200"><b>Environment</b></td>
+    <td width="640">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fedora/fedora-original.svg" title="Fedora" alt="Fedora" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nixos/nixos-original.svg" title="NixOS" alt="NixOS" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" title="Git" alt="Git" width="36" height="36" />
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" title="VS Code" alt="VS Code" width="36" height="36" />
+    </td>
+  </tr>
+</table>
+
+### Activity
+
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LouisHLT&theme=github_dark" alt="GitHub contributions over the last year" width="64%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LouisHLT&layout=compact&theme=github_dark&hide_border=true&exclude_repo=Popeye" alt="Most used languages" width="33%" />
+</p>
